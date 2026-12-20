@@ -1,0 +1,10 @@
+{
+    "name": "DarkFogControl",
+    "description": "黑雾操控：清理地面黑雾，调节太空巢穴和地面基地的威胁与等级，控制中继站发射，处理废墟和地热建造。",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/lilingxi1998/DarkFogControl",
+    "dependencies": [
+        "xiaoye97-BepInEx-5.4.17",
+        "soarqin-UXAssist-1.6.5"
+    ]
+}
