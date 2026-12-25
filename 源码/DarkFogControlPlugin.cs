@@ -81,7 +81,7 @@ namespace DarkFogControl
             I18N.Add(KillGroundUnitsKey, "Kill ground Dark Fog units", "消灭地面黑雾单位");
             I18N.Add(DestroyGroundBuildingsKey, "Destroy ground Dark Fog buildings", "消灭地面黑雾建筑");
             I18N.Add(ClearCurrentPlanetKey, "Thoroughly destroy ground Dark Fog bases", "彻底摧毁地面黑雾基地");
-            I18N.Add(DeleteOwnerlessRuinsKey, "Delete ownerless ruins", "删除无主废墟");
+            I18N.Add(DeleteOwnerlessRuinsKey, "Delete ownerless ground ruins", "删除地面无主废墟");
             I18N.Add(GeothermalRuinBuildKey, "Geothermal ruin build", "地热废墟建造");
             I18N.Add(AutoClearGroundUnitsKey, "Auto clear ground Dark Fog units", "持续消灭地面黑雾单位");
             I18N.Add(AutoClearGroundBuildingsKey, "Auto clear ground Dark Fog buildings", "持续消灭地面黑雾建筑");
@@ -90,7 +90,7 @@ namespace DarkFogControl
             I18N.Add(RelayLaunchDisabledKey, "Stop relay launch", "停止中继站发射");
             I18N.Add(MaxDarkFogHivesKey, "Max space Dark Fog hive level", "太空黑雾巢穴升满级");
             I18N.Add(MaxDarkFogBasesKey, "Max ground Dark Fog base level", "地面黑雾基地升满级");
-            I18N.Add(ManualLaunchKey, "Launch relays to all summoning beacons", "为所有召唤信标发射中继器");
+            I18N.Add(ManualLaunchKey, "Launch relays for summoning beacons across the star system", "全星系召唤发射");
             I18N.Apply();
         }
 
